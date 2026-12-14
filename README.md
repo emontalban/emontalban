@@ -1,55 +1,67 @@
 
 
-# Hello there 👋
+<img src="./assets/cabecera.png" width="100%" alt="emontalban · Desarrolladora backend y frontend · C++, Python, JavaScript y React">
 
-Welcome to my GitHub profile! 🚀
+## 👩🏻‍💻 Sobre mí
 
-🌱 I’m currently learning Full stack developer
+He trabajado en el desarrollo de software de gestión de almacenes con C++ y MySQL. Aquí comparto aplicaciones web, proyectos de análisis de datos y los tutoriales que escribo mientras programo.
+
+```javascript
+const emontalban = {
+  backend: ["C++", "Python", "Node.js"],
+  frontend: ["JavaScript", "React", "Vue"],
+  datos: ["MySQL", "MongoDB"],
+  intereses: ["Inteligencia artificial", "Automatización"]
+}
+```
+
+## 🚀 Proyectos destacados
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://butacaemocionalv2.streamlit.app/"><img src="./assets/butaca.png" width="100%" alt="Abrir Butaca Emocional"></a><br>
+<strong>Butaca Emocional</strong><br>
+Análisis de emociones con Python y procesamiento del lenguaje natural.<br><br>
+<a href="https://butacaemocionalv2.streamlit.app/">Ver aplicación ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/emontalban/Tutorial-librerias-de-Python"><img src="./assets/python.png" width="100%" alt="Abrir el tutorial de Python"></a><br>
+<strong>Análisis de datos con Python</strong><br>
+Limpieza de datos con Pandas y gráficos con Matplotlib y Seaborn.<br><br>
+<a href="https://github.com/emontalban/Tutorial-librerias-de-Python">Ver tutorial ↗</a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/emontalban/the-reading-cauldron-front"><img src="./assets/lectura.png" width="100%" alt="Abrir The Reading Cauldron"></a><br>
+<strong>The Reading Cauldron</strong><br>
+Aplicación web de lectura.<br><br>
+<a href="https://github.com/emontalban/the-reading-cauldron-front">Frontend ↗</a> · <a href="https://github.com/emontalban/the-reading-cauldron-back">Backend ↗</a>
+</td>
+<td valign="top">
+<a href="https://github.com/emontalban/App_Weather_wizard"><img src="./assets/tiempo.png" width="100%" alt="Abrir Weather Wizard"></a><br>
+<strong>Weather Wizard</strong><br>
+Aplicación para consultar el tiempo.<br><br>
+<a href="https://github.com/emontalban/App_Weather_wizard">Ver proyecto ↗</a>
+</td>
+</tr>
+</table>
+
+## 🛠️ Tecnologías
+
+| Área | Tecnologías |
+| --- | --- |
+| **Backend y datos** | ![C++, Python, Node.js, MySQL y MongoDB](https://skillicons.dev/icons?i=cpp,py,nodejs,mysql,mongodb&theme=dark) |
+| **Frontend** | ![HTML, CSS, JavaScript, React y Vue](https://skillicons.dev/icons?i=html,css,js,react,vue&theme=dark) |
+| **Herramientas** | ![Git, GitHub, Linux, Figma y VS Code](https://skillicons.dev/icons?i=git,github,linux,figma,vscode&theme=dark) |
+
+## 📚 Recursos para aprender
+
+[JavaScript](https://github.com/emontalban/JavaScript_Tutorial) · [Git](https://github.com/emontalban/Git_Tutorial) · [Wiki de JavaScript](https://github.com/emontalban/Tutorial_Wiki_JavaScript) · [React](https://github.com/emontalban/React_Tutorial)
+
+<!-- SERPIENTE -->
 
 ---
 
-## 📊 Estadísticas
-<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=emontalban&layout=compact&langs_count=8&theme=algolia" alt="Emontalban"/>
-<p>
-<a href="https://github.com/emontalban">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=emontalban&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-
-</a>
-</p>
-
-
-
----
-
-## 🛠️ Tecnologías y lenguajes
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=white)
-
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) 
-
----
-## ⚙️ Herramientas y Plataformas
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Trello](https://img.shields.io/badge/-Trello-0079BF?style=flat&logo=trello&logoColor=white)
-![Slack](https://img.shields.io/badge/-Slack-4A154B?style=flat&logo=slack&logoColor=white)
-![Discord](https://img.shields.io/badge/-Discord-5865F2?style=flat&logo=discord&logoColor=white)
-
-<hr>
-
-
-
-
-<a href="https://codepen.io/NoitaHexe" target="_blank">
-<img src=https://img.shields.io/badge/codepen-%23131417.svg?&style=for-the-badge&logo=codepen&logoColor=white alt=codepen style="margin-bottom: 5px;" />
-</a>
-<!-- Comentarios invisibles para ti
-Este README está diseñado para mostrar estadísticas, lenguajes y skills.
-Puedes actualizar los badges o añadir nuevas secciones en cualquier momento.
--->
+<p align="center"><a href="https://codepen.io/NoitaHexe">CodePen ↗</a></p>
