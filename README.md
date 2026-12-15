@@ -15,7 +15,7 @@ const emontalban = {
 }
 ```
 
-## 🚀 Proyectos destacados
+## 🚀 Proyectos de desarrollo
 
 <table>
 <tr>
@@ -26,28 +26,41 @@ Análisis de emociones con Python y procesamiento del lenguaje natural.<br><br>
 <a href="https://butacaemocionalv2.streamlit.app/">Ver aplicación ↗</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/emontalban/Tutorial-librerias-de-Python"><img src="./assets/python.png" width="100%" alt="Abrir el tutorial de Python"></a><br>
-<strong>Análisis de datos con Python</strong><br>
-Limpieza de datos con Pandas y gráficos con Matplotlib y Seaborn.<br><br>
-<a href="https://github.com/emontalban/Tutorial-librerias-de-Python">Ver tutorial ↗</a>
+<a href="https://github.com/emontalban/Exploratory-Data-Analysis-EDA-EmpresasUnicornio"><img src="./assets/unicornio.png" width="100%" alt="Abrir Empresas Unicornio"></a><br>
+<strong>Empresas Unicornio</strong><br>
+Exploración y limpieza de datos de empresas unicornio con Python y Pandas.<br><br>
+<a href="https://github.com/emontalban/Exploratory-Data-Analysis-EDA-EmpresasUnicornio">Ver proyecto ↗</a>
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/emontalban/the-reading-cauldron-front"><img src="./assets/lectura.png" width="100%" alt="Abrir The Reading Cauldron"></a><br>
 <strong>The Reading Cauldron</strong><br>
 Aplicación web de lectura.<br><br>
 <a href="https://github.com/emontalban/the-reading-cauldron-front">Frontend ↗</a> · <a href="https://github.com/emontalban/the-reading-cauldron-back">Backend ↗</a>
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/emontalban/App_Weather_wizard"><img src="./assets/tiempo.png" width="100%" alt="Abrir Weather Wizard"></a><br>
 <strong>Weather Wizard</strong><br>
 Aplicación para consultar el tiempo.<br><br>
 <a href="https://github.com/emontalban/App_Weather_wizard">Ver proyecto ↗</a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/emontalban/Reto-mi-gestor-de-gastos"><img src="./assets/gastos.png" width="100%" alt="Abrir Mi gestor de gastos"></a><br>
+<strong>Mi gestor de gastos</strong><br>
+Proyecto de gestión de gastos personales.<br><br>
+<a href="https://github.com/emontalban/Reto-mi-gestor-de-gastos">Ver proyecto ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/emontalban/Menu-Restaurante"><img src="./assets/restaurante.png" width="100%" alt="Abrir Menú Restaurante"></a><br>
+<strong>Menú Restaurante</strong><br>
+Presentación digital de la carta de un restaurante.<br><br>
+<a href="https://github.com/emontalban/Menu-Restaurante">Ver proyecto ↗</a>
+</td>
+</tr>
 </table>
-
 
 <h2>📚 Proyectos de documentación técnica</h2>
 
@@ -78,7 +91,6 @@ Aplicación para consultar el tiempo.<br><br>
   </tr>
 </table>
 
-
 ## 🛠️ Tecnologías
 
 | Área | Tecnologías |
@@ -87,11 +99,9 @@ Aplicación para consultar el tiempo.<br><br>
 | **Frontend** | ![HTML, CSS, JavaScript, React y Vue](https://skillicons.dev/icons?i=html,css,js,react,vue&theme=dark) |
 | **Herramientas** | ![Git, GitHub, Linux, Figma y VS Code](https://skillicons.dev/icons?i=git,github,linux,figma,vscode&theme=dark) |
 
-## 📚 Recursos para aprender
+## 🐍 Mis contribuciones
 
-[JavaScript](https://github.com/emontalban/JavaScript_Tutorial) · [Git](https://github.com/emontalban/Git_Tutorial) · [Wiki de JavaScript](https://github.com/emontalban/Tutorial_Wiki_JavaScript) · [React](https://github.com/emontalban/React_Tutorial)
-
-<!-- SERPIENTE -->
+<img src="./assets/serpiente.svg" width="100%" alt="Animación de mis contribuciones en GitHub">
 
 ---
 
