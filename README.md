@@ -69,24 +69,24 @@ Presentación digital de la carta de un restaurante.<br><br>
 <table>
   <tr>
     <td width="33%" align="center">
-      <a href="https://github.com/emontalban/JavaScript_Tutorial"><img src="./javascript.png" width="100%" alt="Consultar JavaScript"></a>
+      <a href="https://github.com/emontalban/JavaScript_Tutorial"><img src="./assets/javascript.png" width="75%" alt="Consultar JavaScript"></a>
     </td>
     <td width="33%" align="center">
-      <a href="https://github.com/emontalban/Tutorial_Wiki_JavaScript"><img src="./javascript-avanzado.png" width="100%" alt="Consultar JavaScript avanzado"></a>
+      <a href="https://github.com/emontalban/Tutorial_Wiki_JavaScript"><img src="./assets/javascript-avanzado.png" width="75%" alt="Consultar JavaScript avanzado"></a>
     </td>
     <td width="33%" align="center">
-      <a href="https://github.com/emontalban/React_Tutorial"><img src="./react.png" width="100%" alt="Consultar React"></a>
+      <a href="https://github.com/emontalban/React_Tutorial"><img src="./assets/react.png" width="75%" alt="Consultar React"></a>
     </td>
   </tr>
   <tr>
     <td width="33%" align="center">
-      <a href="https://github.com/emontalban/Git_Tutorial"><img src="./git.png" width="100%" alt="Consultar Git"></a>
+      <a href="https://github.com/emontalban/Git_Tutorial"><img src="./assets/git.png" width="75%" alt="Consultar Git"></a>
     </td>
     <td width="33%" align="center">
-      <a href="https://github.com/emontalban/Tutorial-librerias-de-Python"><img src="./python.png" width="100%" alt="Consultar Python"></a>
+      <a href="https://github.com/emontalban/Tutorial-librerias-de-Python"><img src="./assets/python.png" width="75%" alt="Consultar Python"></a>
     </td>
     <td width="33%" align="center">
-      <a href="https://github.com/emontalban/UML_Tutorial"><img src="./uml.png" width="100%" alt="Consultar UML"></a>
+      <a href="https://github.com/emontalban/UML_Tutorial"><img src="./assets/uml.png" width="75%" alt="Consultar UML"></a>
     </td>
   </tr>
 </table>
